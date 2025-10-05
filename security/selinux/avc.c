@@ -173,7 +173,7 @@ static void avc_dump_query(struct audit_buffer *ab, u32 ssid, u32 tsid, u16 tcla
 		goto bypass_orig_flow;
 	}
 #endif
->>>>>>> e78909ecbb7a (kernel: Backport susfs v1.5.11 for k4.9)
+	
 	if (rc)
 		audit_log_format(ab, " tsid=%d", tsid);
 	else {
